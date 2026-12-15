@@ -15,6 +15,10 @@ legal/
 │   ├── README.md
 │   ├── privacy-policy.md
 │   └── terms-of-use.md
+├── mylicensecard/
+│   ├── README.md
+│   ├── privacy-policy.md
+│   └── support.md
 ├── [app-2]/
 │   ├── README.md
 │   ├── privacy-policy.md
@@ -30,6 +34,7 @@ legal/
 ## 📱 Apps
 
 - **[MyStocky](mystocky/)** — Home inventory and storage management
+- **[הרישיון שלי / MyLicenseCard](mylicensecard/)** — Offline firearm license card (Hebrew)
 
 More apps coming soon.
 
@@ -42,6 +47,8 @@ These documents are published as web pages via GitHub Pages (Jekyll):
 - **Home:** https://elicohen.github.io/legal/
 - **MyStocky Privacy Policy:** https://elicohen.github.io/legal/mystocky/privacy-policy/
 - **MyStocky Terms of Use:** https://elicohen.github.io/legal/mystocky/terms-of-use/
+- **MyLicenseCard Privacy Policy:** https://elicohen.github.io/legal/mylicensecard/privacy-policy/
+- **MyLicenseCard Support:** https://elicohen.github.io/legal/mylicensecard/support/
 
 > **To enable:** in the repo **Settings → Pages**, set **Source = Deploy from a branch**, branch **main**, folder **/ (root)**.
 
