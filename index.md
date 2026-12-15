@@ -19,4 +19,13 @@ Home inventory and storage management for iOS.
 
 ---
 
+## הרישיון שלי (MyLicenseCard)
+
+Offline firearm license card for iOS (Hebrew).
+
+- [מדיניות פרטיות / Privacy Policy]({{ "/mylicensecard/privacy-policy/" | relative_url }})
+- [תמיכה / Support]({{ "/mylicensecard/support/" | relative_url }})
+
+---
+
 For questions about these documents, contact the support email listed in each app's documents.
